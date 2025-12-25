@@ -104,17 +104,7 @@ Typed API models (tmdb.types.ts)
 Server Components + Client Components
 
 Revalidation & caching strategies
-
-📦 Environment Variables
-
-Create a .env.local file:
-
-NEXT_PUBLIC_TMDB_API_KEY=your_tmdb_api_key_here
-
-
-You can get the key from:
-👉 https://www.themoviedb.org/settings/api
-
+ 
 ▶️ Running the App
 npm install
 npm run dev
